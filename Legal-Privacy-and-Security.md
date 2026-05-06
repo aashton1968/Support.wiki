@@ -7,15 +7,12 @@ All personal data used by our apps is stored locally on your device unless a fea
 Your information is not uploaded, sold, shared, or tracked by us.
 ---
 📡 Network Connections
-Our apps only connect to external services when you explicitly enable a feature that requires it (such as platform‑provided integrations like HealthKit, CloudKit, or similar services).
-There are no background tracking services, no analytics SDKs, and no advertising networks embedded in our apps.
+Our apps only connect to external services when you enable a feature that requires it, such as platform integrations like HealthKit or CloudKit.
+There are no background tracking services, analytics SDKs, or advertising networks.
 ---
 🚫 No Ads. No Tracking.
-Our apps:
-• Do not display third‑party advertising
-• Do not sell personal information
-• Do not use tracking SDKs
-• Do not collect marketing or behavioral data
+Our apps do not display third‑party advertising.
+They do not sell personal information, use tracking SDKs, or collect marketing or behavioral data.
 ---
 📤 Sharing Your Data
 You remain in full control of your information.
