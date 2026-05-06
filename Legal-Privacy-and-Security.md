@@ -1,46 +1,26 @@
-# 🔒 Privacy & Security
-
-Your health data is deeply personal.  
-Diabetic Sidekick is designed to protect your privacy and keep your information secure.
-
+🔒 Privacy & Security
+Your personal data is important.
+Our apps are designed with privacy‑first principles and a commitment to keeping your information secure.
 ---
-
-## 🛡 Local Data Storage
-
-All personal data entered into Diabetic Sidekick is stored **locally on your device**.
-
-Your information is not uploaded, sold, shared, or tracked.
-
+🛡 Local Data Storage
+All personal data used by our apps is stored locally on your device unless a feature explicitly requires otherwise.
+Your information is not uploaded, sold, shared, or tracked by us.
 ---
-
-## 📡 Network Connections
-
-Diabetic Sidekick only connects to external services when you explicitly enable them (such as the HealthKit integration).
-
-No background tracking or advertising connections exist.
-
+📡 Network Connections
+Our apps only connect to external services when you explicitly enable a feature that requires it (such as platform‑provided integrations like HealthKit, CloudKit, or similar services).
+There are no background tracking services, no analytics SDKs, and no advertising networks embedded in our apps.
 ---
-
-## 🚫 No Ads. No Tracking.
-
-Diabetic Sidekick:
-
-- Does not display third-party advertising  
-- Does not sell personal information  
-- Does not use tracking SDKs  
-- Does not collect marketing data  
-
+🚫 No Ads. No Tracking.
+Our apps:
+• Do not display third‑party advertising
+• Do not sell personal information
+• Do not use tracking SDKs
+• Do not collect marketing or behavioral data
 ---
-
-## 📤 Sharing Your Data
-
-You remain in full control of your data.
-
-If you choose to share information with your healthcare provider, you do so manually using your own exported information.
-
+📤 Sharing Your Data
+You remain in full control of your information.
+If you choose to share data with a healthcare provider, another app, or a third party, this is done manually and only at your direction.
 ---
-
-## 🧭 Our Promise
-
-Your data belongs to **you**.  
-Diabetic Sidekick is built with privacy-first principles and transparent design.
+🧭 Our Promise
+Your data belongs to you.
+All of our apps are built with transparency, minimal data collection, and user control at the core.
