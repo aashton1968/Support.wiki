@@ -8,7 +8,7 @@ If you need help, have questions, or want to report an issue, you’re in the ri
 ## 🆘 **Get Help**
 
 **Bug Reports & Feature Requests:**  
-https://github.com/AshtonITConsulting/support/issues
+https://github.com/aashton1968/Support/issues
 
 When reporting an issue, please include:
 
