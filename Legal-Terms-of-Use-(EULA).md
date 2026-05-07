@@ -1,5 +1,4 @@
 📜 **Terms of Use (EULA)**  
-Last updated: 22 January 2026
 
 **Acceptance of Terms**  
 These Terms of Use (“Terms”) govern your use of this app.  
