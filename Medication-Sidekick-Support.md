@@ -8,7 +8,7 @@ If you need help managing reminders or tracking medications, you’re in the rig
 ## 🆘 **Get Help**
 
 **Bug Reports & Feature Requests:**  
-https://github.com/AshtonITConsulting/support/issues
+https://github.com/aashton1968/Support/issues
 
 When reporting an issue, please include:
 
