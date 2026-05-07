@@ -43,3 +43,11 @@ Subscriptions automatically renew unless canceled at least 24 hours before the e
 Your Apple ID will be charged within 24 hours prior to renewal.  
 You can manage or cancel your subscription at any time in your Apple ID / App Store account settings.  
 The developer
+
+## No Professional Advice
+
+Some apps may provide information related to health, wellness, finance, or personal organization.  
+All information, calculations, charts, and insights are provided for informational purposes only and are not a substitute for professional medical, financial, therapeutic, or other specialized advice.  
+The apps do not diagnose, treat, cure, prevent, or manage any medical or financial condition, and they are not medical devices.  
+You should always consult a qualified professional regarding decisions related to your health, finances, or other specialized matters.  
+You are solely responsible for how you interpret and use the information provided by the apps.
