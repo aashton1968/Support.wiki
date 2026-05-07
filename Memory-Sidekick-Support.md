@@ -8,7 +8,7 @@ If you need help with reminders, notes, or memory tools, you’re in the right p
 ## 🆘 **Get Help**
 
 **Bug Reports & Feature Requests:**  
-https://github.com/AshtonITConsulting/support/issues
+https://github.com/aashton1968/Support/issues
 
 When reporting an issue, please include:
 
