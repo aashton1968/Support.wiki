@@ -10,4 +10,3 @@
 - [EULA](Legal-Eula)
 - [Privacy Policy](Legal-Privacy-Policy)
 - [Terms of Use](Legal-Terms-of-Use)
-- [Medical Disclaimer](Legal-Medical-Disclaimer)
