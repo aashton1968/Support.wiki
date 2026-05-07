@@ -1,8 +1,7 @@
-📜 **Terms of Use (EULA)**  
+📜 **Terms of Use (EULA)**
 
 **Acceptance of Terms**  
-These Terms of Use (“Terms”) govern your use of this app.  
-By downloading, installing, accessing, or using the app, you agree to be bound by these Terms.  
+By downloading, installing, accessing, or using this app, you agree to be bound by these Terms of Use (“Terms”).  
 If you do not agree to these Terms, you should not use the app.
 
 **Description of the App**  
@@ -42,59 +41,4 @@ Trial eligibility is determined by Apple and may be limited to one trial per sub
 **Billing and Auto‑Renewal**  
 Subscriptions are billed through your Apple ID account.  
 Subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period.  
-Your Apple ID will be charged within 24 hours prior to renewal.  
-You can manage or cancel your subscription at any time in your Apple ID / App Store account settings.  
-The developer does not have access to your payment information and cannot manage billing, cancellations, or refunds.
-
-**Cancellations and Refunds**  
-You may cancel your subscription at any time via your Apple ID subscription settings.  
-After cancellation, access to paid features continues until the end of the current billing period.  
-Refunds are governed by Apple’s refund policies and must be requested directly from Apple.
-
-**Use of the App**  
-You agree to use the app only for lawful purposes.  
-You agree not to misuse, abuse, reverse‑engineer, or attempt unauthorized access to the app.  
-You agree not to interfere with the app’s operation or security.  
-We may suspend or terminate access if these Terms are violated.
-
-**Data & Privacy**  
-How data is handled is described in the app’s Privacy Policy, which forms part of these Terms.  
-You are responsible for the accuracy of data you enter, the security of your device, and managing app permissions.
-
-**Intellectual Property**  
-The app and all associated content (including design, text, graphics, and code) are owned by or licensed to the developer and protected by intellectual property laws.  
-You are granted a limited, non‑exclusive, non‑transferable, revocable license to use the app for personal, non‑commercial purposes.  
-You may not copy, modify, distribute, sell, or reverse‑engineer any part of the app except as permitted by law.
-
-**Third‑Party Services**  
-The app may rely on Apple‑provided services such as:  
-- Apple Health (HealthKit)  
-- iCloud (CloudKit)  
-- App Store subscription services  
-Your use of these services is governed by Apple’s terms and policies.  
-We are not responsible for third‑party services beyond our control.
-
-**Disclaimer of Warranties**  
-The app is provided “AS IS” and “AS AVAILABLE”, without warranties of any kind.  
-We do not guarantee that the app will be error‑free, uninterrupted, accurate, or suitable for your specific needs.  
-To the maximum extent permitted by law, all implied warranties are disclaimed.
-
-**Limitation of Liability**  
-To the maximum extent permitted by law:  
-- We are not liable for indirect, incidental, or consequential damages arising from use of the app.  
-- Our total liability shall not exceed the amount paid by you for subscriptions in the three months preceding the claim, or the minimum amount required by law.  
-Some jurisdictions may not allow certain limitations, so these limits may not apply to you.
-
-**Termination**  
-We may suspend or terminate access to the app if these Terms are violated or if the app is discontinued.  
-You may stop using the app at any time.  
-Termination does not entitle you to a refund, which is governed by Apple’s policies.
-
-**Governing Law**  
-These Terms are governed by the laws of British Columbia, Canada, without regard to conflict‑of‑law principles.  
-Any disputes shall be resolved in the courts of British Columbia unless otherwise required by applicable law.
-
-**Apple Standard EULA**  
-This agreement incorporates Apple’s Standard End User License Agreement (EULA):  
-https://www.apple.com/legal/internet-services/itunes/dev/stdeula/  
-If there is a conflict between Apple’s EULA and these Terms, Apple’s EULA will prevail.
+Your Apple
