@@ -7,6 +7,6 @@
 
 ## Legal
 - [Privacy & Security](Legal-Privacy-and-Security)
-- [EULA](Legal-Eula)
+- [Terms of Use](Legal-Terms-of-Use (EULA))
 - [Privacy Policy](Legal-Privacy-Policy)
-- [Terms of Use](Legal-Terms-of-Use)
+
