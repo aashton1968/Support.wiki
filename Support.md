@@ -6,7 +6,7 @@ If you need help with our app, you're in the right place.
 
 ## 🆘 **Get Help**
 **Bug Reports & Feature Requests:**  
-https://github.com/yourusername/support/issues
+https://github.com/aashton1968/support/issues
 
 When reporting an issue, please include:
 - Device type  
